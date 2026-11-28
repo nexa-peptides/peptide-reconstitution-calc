@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or its reference vectors, please cite it as below."
+title: "peptide-reconstitution-calc: unit-safe reconstitution arithmetic and reference vectors"
+type: software
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - name: "Nexa Peptides"
+    website: "https://nexa-peptides.com/"
+url: "https://nexa-peptides.com/calculadora/"
+keywords: [peptide, reconstitution, unit conversion, laboratory arithmetic, reference vectors]

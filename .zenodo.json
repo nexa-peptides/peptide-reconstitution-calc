@@ -1,0 +1,11 @@
+{
+  "title": "peptide-reconstitution-calc: unit-safe reconstitution arithmetic and reference vectors",
+  "upload_type": "software",
+  "description": "<p>Small, dependency-free Python and JavaScript implementations of the arithmetic used to reconstitute lyophilized research peptides: mass unit conversion, concentration after dilution, volume containing a target mass, and conversion to U-100 syringe graduations. Includes 312 reference vectors (CSV) for validating other implementations.</p><p>Research-use-only laboratory arithmetic. It makes no dosing, administration or clinical claims.</p><p>Maintained by Nexa Peptides. Live calculator and documentation in Spanish: <a href=\"https://nexa-peptides.com/calculadora/\">https://nexa-peptides.com/calculadora/</a></p>",
+  "creators": [{ "name": "Nexa Peptides" }],
+  "license": "MIT",
+  "keywords": ["peptide", "reconstitution", "unit conversion", "laboratory arithmetic", "reference vectors"],
+  "related_identifiers": [
+    { "identifier": "https://nexa-peptides.com/calculadora/", "relation": "isDocumentedBy", "resource_type": "other" }
+  ]
+}

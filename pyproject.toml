@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peptide-reconstitution-calc"
+version = "0.1.0"
+description = "Unit-safe reconstitution arithmetic for lyophilized research peptides (research use only)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Nexa Peptides" }]
+keywords = ["peptide", "reconstitution", "unit conversion", "laboratory", "calculator"]
+
+[project.urls]
+Homepage = "https://nexa-peptides.com/calculadora/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
