@@ -1,0 +1,10 @@
+version: 1.2
+workflows:
+  - name: verify-reference-vectors
+    subclass: CWL
+    primaryDescriptorPath: /workflows/verify-reference-vectors.cwl
+    testParameterFiles:
+      - /workflows/test-params.json
+    readMePath: /docs/workflow.md
+    authors:
+      - name: Nexa Peptides

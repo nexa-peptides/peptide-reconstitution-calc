@@ -1,5 +1,9 @@
-__pycache__/
-.pytest_cache/
 *.egg-info/
-dist/
+*.tgz
+.pytest_cache/
+__pycache__/
 build/
+cwl-out/
+dist/
+node_modules/
+site/

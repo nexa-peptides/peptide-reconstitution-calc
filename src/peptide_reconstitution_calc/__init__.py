@@ -12,6 +12,7 @@ from .core import (
     to_mg,
     reconstitute,
 )
+from .syringe import syringe_svg
 
 __all__ = [
     "Reconstitution",
@@ -20,5 +21,18 @@ __all__ = [
     "u100_units",
     "to_mg",
     "reconstitute",
+    "syringe_svg",
+    "validate_coa",
+    "is_valid_coa",
+    "load_schema",
 ]
-__version__ = "0.1.0"
+__version__ = "0.2.0"
+
+
+def __getattr__(name):
+    # Loaded lazily so that ``python -m peptide_reconstitution_calc.coa`` runs cleanly.
+    if name in ("validate_coa", "is_valid_coa", "load_schema"):
+        from . import coa
+
+        return getattr(coa, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

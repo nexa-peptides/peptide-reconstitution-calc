@@ -1,0 +1,60 @@
+# Publishes to PyPI and npm when a GitHub release is published (or on demand).
+# PyPI: trusted publishing (no token). Configure the publisher on pypi.org with
+#   owner nexa-peptides, repository peptide-reconstitution-calc,
+#   workflow publish.yml, environment pypi.
+# npm: the first version needs a granular token saved as the repository secret
+#   NPM_TOKEN. After that, configure trusted publishing on npmjs.com
+#   (workflow publish.yml, environment npm) and delete the secret.
+name: publish
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Where to publish"
+        type: choice
+        options: [both, pypi, npm]
+        default: both
+
+jobs:
+  pypi:
+    if: github.event_name == 'release' || inputs.target != 'npm'
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest && python -m pytest -q
+      - run: pip install build && python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  npm:
+    if: github.event_name == 'release' || inputs.target != 'pypi'
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      HAS_NPM_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g npm@latest
+      - run: npm test
+      - name: Publish with token (first version)
+        if: env.HAS_NPM_TOKEN == 'true'
+        run: |
+          echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > ~/.npmrc
+          npm publish --provenance --access public
+          rm ~/.npmrc
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Publish with trusted publishing
+        if: env.HAS_NPM_TOKEN != 'true'
+        run: npm publish --provenance --access public

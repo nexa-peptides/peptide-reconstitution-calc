@@ -1,0 +1,8 @@
+{
+  "source_dir": { "class": "Directory", "path": "../src" },
+  "vectors": {
+    "class": "File",
+    "path": "../data/reference_vectors.csv",
+    "format": "http://edamontology.org/format_3752"
+  }
+}

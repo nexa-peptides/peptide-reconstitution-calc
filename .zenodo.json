@@ -1,11 +1,28 @@
 {
-  "title": "peptide-reconstitution-calc: unit-safe reconstitution arithmetic and reference vectors",
+  "title": "peptide-reconstitution-calc: unit-safe reconstitution arithmetic, reference vectors, U-100 syringe diagram and COA schema",
   "upload_type": "software",
-  "description": "<p>Small, dependency-free Python and JavaScript implementations of the arithmetic used to reconstitute lyophilized research peptides: mass unit conversion, concentration after dilution, volume containing a target mass, and conversion to U-100 syringe graduations. Includes 312 reference vectors (CSV) for validating other implementations.</p><p>Research-use-only laboratory arithmetic. It makes no dosing, administration or clinical claims.</p><p>Maintained by Nexa Peptides. Live calculator and documentation in Spanish: <a href=\"https://nexa-peptides.com/calculadora/\">https://nexa-peptides.com/calculadora/</a></p>",
-  "creators": [{ "name": "Nexa Peptides" }],
+  "description": "<p>Small, dependency-free Python and JavaScript implementations of the arithmetic used to reconstitute lyophilized research peptides: mass unit conversion, concentration after dilution, volume containing a target mass, and conversion to U-100 syringe graduations. Includes 312 reference vectors (CSV) for validating other implementations, a verifier for CSV results, a U-100 syringe diagram (SVG), a JSON Schema for certificates of analysis with a validator, and a CWL workflow that reproduces the reference vectors.</p><p>Research-use-only laboratory arithmetic. It makes no dosing, administration or clinical claims.</p><p>Maintained by Nexa Peptides. Live calculator in Spanish: <a href=\"https://nexa-peptides.com/calculadora/\">https://nexa-peptides.com/calculadora/</a></p>",
+  "creators": [
+    {
+      "name": "Nexa Peptides"
+    }
+  ],
   "license": "MIT",
-  "keywords": ["peptide", "reconstitution", "unit conversion", "laboratory arithmetic", "reference vectors"],
+  "keywords": [
+    "peptide",
+    "reconstitution",
+    "unit conversion",
+    "laboratory arithmetic",
+    "reference vectors",
+    "U-100",
+    "certificate of analysis",
+    "CWL"
+  ],
   "related_identifiers": [
-    { "identifier": "https://nexa-peptides.com/calculadora/", "relation": "isDocumentedBy", "resource_type": "other" }
+    {
+      "identifier": "https://nexa-peptides.com/calculadora/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
   ]
 }

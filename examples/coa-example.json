@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "research_use_only": true,
+  "product": {
+    "name": "Example peptide",
+    "sequence": "GEPPPGKPADDAGLV",
+    "molecular_formula": "C62H98N16O22",
+    "molecular_weight_g_per_mol": 1419.53,
+    "declared_content_mg": 10
+  },
+  "lot": { "id": "EX-2026-001", "manufacture_date": "2026-09-15" },
+  "laboratory": {
+    "name": "Example Analytical Laboratory",
+    "report_id": "EAL-000123",
+    "verification_url": "https://example.org/verify/EAL-000123"
+  },
+  "report": { "issued": "2026-10-02", "sample_received": "2026-09-28" },
+  "results": {
+    "purity_percent": 99.1,
+    "purity_method": "HPLC",
+    "identity_confirmed": true,
+    "identity_method": "LC-MS",
+    "measured_mass_da": 1419.5,
+    "measured_content_mg": 10.2
+  },
+  "notes": "Illustrative values only. Not a real certificate."
+}
