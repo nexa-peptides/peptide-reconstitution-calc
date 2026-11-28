@@ -1,5 +1,7 @@
 # peptide-reconstitution-calc
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614427.svg)](https://doi.org/10.5281/zenodo.24614427)
+
 Unit-safe arithmetic for reconstituting lyophilized research peptides, in Python and JavaScript, with a set of reference vectors for validating other implementations.
 
 Maintained by [Nexa Peptides](https://nexa-peptides.com/). The same arithmetic runs in the live calculator (in Spanish): **https://nexa-peptides.com/calculadora/**
