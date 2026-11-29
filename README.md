@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614427.svg)](https://doi.org/10.5281/zenodo.24614427)
 [![tests](https://github.com/nexa-peptides/peptide-reconstitution-calc/actions/workflows/tests.yml/badge.svg)](https://github.com/nexa-peptides/peptide-reconstitution-calc/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/peptide-reconstitution-calc)](https://pypi.org/project/peptide-reconstitution-calc/)
+[![npm](https://img.shields.io/npm/v/peptide-reconstitution-calc)](https://www.npmjs.com/package/peptide-reconstitution-calc)
 [![Documentation](https://readthedocs.org/projects/peptide-reconstitution-calc/badge/?version=latest)](https://peptide-reconstitution-calc.readthedocs.io/)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/nexa-peptides/peptide-reconstitution-calc/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/nexa-peptides/peptide-reconstitution-calc)
 

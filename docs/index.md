@@ -31,11 +31,8 @@ pip install peptide-reconstitution-calc
 npm install peptide-reconstitution-calc
 ```
 
-Until the packages are on PyPI and npm, install from the repository:
-
-```
-pip install git+https://github.com/nexa-peptides/peptide-reconstitution-calc
-```
+- PyPI: [pypi.org/project/peptide-reconstitution-calc](https://pypi.org/project/peptide-reconstitution-calc/)
+- npm: [npmjs.com/package/peptide-reconstitution-calc](https://www.npmjs.com/package/peptide-reconstitution-calc)
 
 ## Links
 
