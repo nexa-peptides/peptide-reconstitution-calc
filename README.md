@@ -2,10 +2,14 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614427.svg)](https://doi.org/10.5281/zenodo.24614427)
 [![tests](https://github.com/nexa-peptides/peptide-reconstitution-calc/actions/workflows/tests.yml/badge.svg)](https://github.com/nexa-peptides/peptide-reconstitution-calc/actions/workflows/tests.yml)
+[![Documentation](https://readthedocs.org/projects/peptide-reconstitution-calc/badge/?version=latest)](https://peptide-reconstitution-calc.readthedocs.io/)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/nexa-peptides/peptide-reconstitution-calc/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/nexa-peptides/peptide-reconstitution-calc)
 
 Unit-safe arithmetic for reconstituting lyophilized research peptides, in Python and JavaScript, with 312 reference vectors for validating other implementations, a U-100 syringe diagram, a certificate-of-analysis (COA) schema and a CWL workflow.
 
 Maintained by [Nexa Peptides](https://nexa-peptides.com/). The same arithmetic runs in the live calculator (in Spanish): **https://nexa-peptides.com/calculadora/**
+
+Documentation: **https://peptide-reconstitution-calc.readthedocs.io/**
 
 > **Research use only.** This project is laboratory arithmetic: unit conversion and concentration. It does not provide dosing, administration, or clinical guidance.
 
