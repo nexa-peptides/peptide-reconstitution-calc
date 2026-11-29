@@ -1,6 +1,6 @@
 {
   "name": "peptide-reconstitution-calc",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Unit-safe reconstitution arithmetic and U-100 syringe diagrams for lyophilized research peptides (research use only).",
   "type": "module",
   "main": "./js/index.mjs",

@@ -26,7 +26,7 @@ The tool runs in the `python:3.12-slim` container when Docker is available. Add 
 ```json
 {
   "library": "peptide-reconstitution-calc",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "tolerance": "0.000001",
   "vectors": 312,
   "failed": 0,
