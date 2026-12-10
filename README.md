@@ -99,6 +99,22 @@ cwltool workflows/verify-reference-vectors.cwl workflows/test-params.json
 
 Recomputes the reference vectors in a `python:3.12-slim` container and writes `report.json`.
 
+## Where to find it
+
+| Platform | What | Link |
+|---|---|---|
+| Zenodo | Software archive (DOI for every release) | https://doi.org/10.5281/zenodo.24614427 |
+| PyPI | Python package | https://pypi.org/project/peptide-reconstitution-calc/ |
+| npm | JavaScript package | https://www.npmjs.com/package/peptide-reconstitution-calc |
+| Read the Docs | Documentation | https://peptide-reconstitution-calc.readthedocs.io/ |
+| Software Heritage | Source code archive | https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/nexa-peptides/peptide-reconstitution-calc |
+| Figshare | Reference vectors dataset | https://doi.org/10.6084/m9.figshare.35151976 |
+| Mendeley Data | Reference vectors dataset | https://doi.org/10.17632/szbkvv4bpf.1 |
+| Dockstore | CWL workflow | https://dockstore.org/workflows/github.com/nexa-peptides/peptide-reconstitution-calc/verify-reference-vectors |
+| WorkflowHub | CWL workflow | https://workflowhub.eu/workflows/2412 |
+| bio.tools | Tool registry entry | https://bio.tools/peptide-reconstitution-calc |
+| Nexa Peptides | Live calculator (Spanish) | https://nexa-peptides.com/calculadora/ |
+
 ## Tests
 
 ```
