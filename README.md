@@ -106,6 +106,7 @@ Recomputes the reference vectors in a `python:3.12-slim` container and writes `r
 | Zenodo | Software archive (DOI for every release) | https://doi.org/10.5281/zenodo.24614427 |
 | PyPI | Python package | https://pypi.org/project/peptide-reconstitution-calc/ |
 | npm | JavaScript package | https://www.npmjs.com/package/peptide-reconstitution-calc |
+| conda-forge | Conda package | https://anaconda.org/conda-forge/peptide-reconstitution-calc |
 | Read the Docs | Documentation | https://peptide-reconstitution-calc.readthedocs.io/ |
 | Software Heritage | Source code archive | https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/nexa-peptides/peptide-reconstitution-calc |
 | Figshare | Reference vectors dataset | https://doi.org/10.6084/m9.figshare.35151976 |
